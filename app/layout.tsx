@@ -217,7 +217,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body>{children}</body>
+      <body>{children}<script src="https://zxh-official-company.pages.dev/zxh-new-year-2027.js" defer /></body>
     </html>
   );
 }
